@@ -1,0 +1,1257 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3小时现场打碟视频dj_长时段DJ现场混音_打碟实录与曲目解析</title>
+<meta name="description" content="3小时现场打碟视频dj栏目收录长时段DJ现场混音实录，含曲目结构拆解、设备与场景清单、新人入坑与判断依据，适合想找整场打碟视频与学习混音编排的爱好者。">
+<meta name="keywords" content="长时段混音实录,现场打碟曲目单,电子音乐派对,混音编排技巧,DJ设备清单">
+<style>
+:root{
+  --bg:#0b0b12;
+  --bg-soft:#12121c;
+  --panel:#161623;
+  --panel-2:#1c1c2c;
+  --line:#2a2a3d;
+  --line-soft:#232336;
+  --text:#ecebf5;
+  --text-soft:#a8a7bd;
+  --text-dim:#7d7c94;
+  --main:#ff3d7f;
+  --main-deep:#c81f5d;
+  --accent:#33e0c0;
+  --accent-2:#ffc93c;
+  --radius-s:8px;
+  --radius:14px;
+  --radius-l:22px;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.9);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --announce-h:42px;
+  --header-h:66px;
+  --stick:calc(var(--announce-h) + var(--header-h));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--stick) + 14px)}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:
+    radial-gradient(900px 520px at 82% -10%,rgba(255,61,127,.16),transparent 62%),
+    radial-gradient(760px 460px at 6% 4%,rgba(51,224,192,.10),transparent 60%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--announce-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,var(--main-deep),#7a1440 55%,#431030);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  font-size:13px;
+}
+.announce-inner{
+  width:min(1360px,100% - 32px);
+  margin:0 auto;
+  display:flex;align-items:center;gap:14px;
+  white-space:nowrap;overflow:hidden;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--accent-2);
+  flex:0 0 auto;box-shadow:0 0 0 4px rgba(255,201,60,.18);
+}
+.announce b{color:#fff;font-weight:700}
+.announce-track{
+  overflow:hidden;flex:1;min-width:0;
+}
+.announce-track span{
+  display:inline-block;
+  color:#ffe6ef;
+}
+.announce a{
+  flex:0 0 auto;color:#fff;border-bottom:1px solid rgba(255,255,255,.5);
+  font-weight:600;
+}
+@media(max-width:740px){
+  .announce{font-size:12px}
+  .announce-inner{width:calc(100% - 20px);gap:8px}
+  .announce .hide-sm{display:none}
+}
+
+/* ============ 页头 ============ */
+.header{
+  position:sticky;top:var(--announce-h);z-index:55;
+  height:var(--header-h);
+  background:rgba(11,11,18,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.header-inner{
+  width:min(1360px,100% - 32px);
+  margin:0 auto;height:100%;
+  display:flex;align-items:center;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:conic-gradient(from 210deg,#ff3d7f,#ffc93c,#33e0c0,#ff3d7f);
+  display:grid;place-items:center;
+  box-shadow:0 0 0 1px rgba(255,255,255,.14),0 8px 20px -10px #ff3d7f;
+}
+.brand-mark svg{width:20px;height:20px}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-size:15px;letter-spacing:.2px;font-weight:800}
+.brand-text small{font-size:10px;color:var(--text-dim);letter-spacing:.18em}
+.main-nav{display:flex;align-items:center;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{
+  padding:7px 11px;border-radius:999px;font-size:13.5px;color:var(--text-soft);
+  white-space:nowrap;transition:.18s;
+}
+.main-nav a:hover{color:var(--text);background:var(--panel-2)}
+.main-nav a.on{color:#fff;background:linear-gradient(135deg,var(--main),#8b1a51);font-weight:600}
+.header-cta{
+  flex:0 0 auto;display:flex;align-items:center;gap:10px;
+}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-soft);
+  padding:7px 13px;border-radius:999px;font-size:13px;cursor:pointer;transition:.18s;
+}
+.btn-ghost:hover{color:#fff;border-color:var(--main)}
+.btn-main{
+  border:0;cursor:pointer;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;
+  color:#12030a;background:linear-gradient(135deg,var(--accent),#8ef0dc);
+  box-shadow:0 8px 22px -12px var(--accent);
+}
+.btn-main:hover{filter:brightness(1.06)}
+@media(max-width:1024px){
+  .main-nav{display:none}
+  .header-inner{gap:12px}
+}
+@media(max-width:740px){
+  .header-cta .btn-ghost{display:none}
+  .brand-text small{display:none}
+}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line-soft);
+}
+.hero-inner{
+  width:min(1360px,100% - 32px);
+  margin:0 auto;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:40px;
+  padding:52px 0 46px;
+  align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;color:var(--accent);
+  border:1px solid rgba(51,224,192,.35);
+  background:rgba(51,224,192,.07);
+  padding:5px 12px;border-radius:999px;margin-bottom:18px;
+  letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(28px,4.2vw,46px);
+  line-height:1.2;margin:0 0 16px;font-weight:900;
+  letter-spacing:-.5px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--main),var(--accent-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{
+  color:var(--text-soft);max-width:56ch;margin:0 0 22px;font-size:15px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.hero-actions .btn-main{padding:11px 22px;font-size:14px}
+.hero-actions .btn-ghost{padding:10px 20px;font-size:14px;border-radius:999px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+.hero-stats div{display:flex;flex-direction:column;line-height:1.3}
+.hero-stats b{font-size:22px;font-weight:800;color:#fff}
+.hero-stats span{font-size:11.5px;color:var(--text-dim);letter-spacing:.06em}
+
+/* 首屏视觉 */
+.hero-visual{position:relative;height:330px}
+.deck-card{
+  position:absolute;inset:0;
+  border-radius:var(--radius-l);
+  background:linear-gradient(160deg,#1d1d2e,#111119 62%);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.deck-card::before{
+  content:"";position:absolute;inset:-40% -20% auto auto;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,61,127,.34),transparent 66%);
+}
+.waveform{
+  position:absolute;left:0;right:0;bottom:0;height:150px;
+  display:flex;align-items:flex-end;gap:4px;padding:0 22px 22px;
+}
+.waveform i{
+  flex:1;border-radius:3px 3px 0 0;
+  background:linear-gradient(180deg,var(--accent),rgba(255,61,127,.85));
+  opacity:.85;
+  animation:pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+.deck-top{padding:24px 26px;position:relative;z-index:2}
+.deck-top .rec{
+  display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.16em;
+  color:#ffd9e5;border:1px solid rgba(255,61,127,.5);padding:4px 10px;border-radius:6px;
+  background:rgba(255,61,127,.12);
+}
+.deck-top .rec i{width:7px;height:7px;background:var(--main);border-radius:50%;box-shadow:0 0 10px var(--main)}
+.deck-title{margin:16px 0 4px;font-size:20px;font-weight:800}
+.deck-sub{font-size:12.5px;color:var(--text-dim)}
+.turntable{
+  position:absolute;right:-30px;top:74px;width:190px;height:190px;border-radius:50%;
+  background:
+    radial-gradient(circle at center,#0a0a10 0 22px,transparent 23px),
+    repeating-radial-gradient(circle at center,#22222f 0 2px,#191924 2px 5px);
+  border:1px solid #33334a;
+  animation:spin 9s linear infinite;
+  box-shadow:inset 0 0 40px rgba(0,0,0,.9);
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){
+  .turntable,.waveform i{animation:none}
+}
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:40px 0 36px}
+  .hero-visual{height:270px;max-width:520px}
+}
+@media(max-width:740px){
+  .hero-visual{height:230px}
+  .turntable{width:140px;height:140px;right:-18px;top:60px}
+  .deck-top{padding:18px}
+}
+
+/* ============ 布局骨架：左侧单栏 ============ */
+.layout{
+  width:min(1360px,100% - 32px);
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:228px minmax(0,1fr);
+  gap:34px;
+  padding:38px 0 20px;
+  align-items:start;
+}
+.side-nav{
+  position:sticky;top:calc(var(--stick) + 18px);
+  display:flex;flex-direction:column;gap:18px;
+}
+.side-box{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  padding:16px;
+}
+.side-box h3{
+  margin:0 0 12px;font-size:12px;letter-spacing:.14em;color:var(--text-dim);
+  font-weight:700;text-transform:uppercase;
+}
+.side-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.side-nav ul a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 9px;border-radius:8px;font-size:13.5px;color:var(--text-soft);
+  transition:.16s;
+}
+.side-nav ul a:hover{background:var(--panel-2);color:#fff}
+.side-nav ul a span{font-size:11px;color:var(--text-dim)}
+.side-nav ul a.on{background:linear-gradient(135deg,rgba(255,61,127,.18),rgba(255,61,127,.04));color:#fff;font-weight:600}
+.side-nav ul a.on span{color:var(--main)}
+.side-note{
+  font-size:12px;color:var(--text-dim);line-height:1.65;
+  border-left:2px solid var(--main);padding-left:10px;
+}
+@media(max-width:1024px){
+  .layout{grid-template-columns:1fr;gap:26px}
+  .side-nav{position:static;flex-direction:row;flex-wrap:wrap}
+  .side-box{flex:1 1 260px}
+  .side-box:first-child{flex:1 1 100%}
+  .side-nav ul{flex-direction:row;flex-wrap:wrap}
+  .side-nav ul li{flex:0 0 auto}
+}
+@media(max-width:740px){
+  .layout{width:calc(100% - 24px);padding-top:24px}
+}
+
+.main{min-width:0;display:flex;flex-direction:column;gap:34px}
+
+/* 通用板块 */
+.section{scroll-margin-top:calc(var(--stick) + 16px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{
+  margin:0;font-size:21px;font-weight:800;letter-spacing:-.2px;
+  display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:19px;border-radius:2px;
+  background:linear-gradient(180deg,var(--main),var(--accent-2));
+}
+.sec-head p{margin:0;font-size:12.5px;color:var(--text-dim)}
+.sec-more{font-size:12.5px;color:var(--accent);white-space:nowrap}
+.sec-more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(150deg,var(--panel),#101018);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius-l);
+  padding:26px 28px;
+}
+.overview p{margin:0 0 12px;color:var(--text-soft);font-size:14.5px;line-height:1.85}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--text);font-weight:700}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{
+  font-size:12px;padding:4px 11px;border-radius:999px;
+  border:1px solid var(--line);color:var(--text-soft);background:var(--bg-soft);
+}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px}
+.card{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:.2s;
+}
+.card:hover{border-color:rgba(255,61,127,.5);transform:translateY(-2px)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0e0e16}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.card:hover .card-cover img{transform:scale(1.05)}
+.card-cover .dur{
+  position:absolute;right:8px;bottom:8px;font-size:11px;font-weight:700;
+  background:rgba(0,0,0,.72);color:#fff;padding:2px 7px;border-radius:5px;
+  letter-spacing:.02em;
+}
+.card-cover .type{
+  position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;
+  background:linear-gradient(135deg,var(--main),#8b1a51);color:#fff;
+  padding:3px 9px;border-radius:5px;
+}
+.card-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0;font-size:15px;font-weight:700;line-height:1.45}
+.card-body p{margin:0;font-size:12.8px;color:var(--text-soft);line-height:1.65;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px}
+.card-tags span{font-size:11px;color:var(--accent);background:rgba(51,224,192,.08);padding:2px 8px;border-radius:5px}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--text-dim);border-top:1px solid var(--line-soft);padding-top:9px}
+.card-meta b{color:var(--accent-2);font-weight:700}
+
+/* 最新更新 列表 */
+.update-list{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);overflow:hidden;
+}
+.update-item{
+  display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;
+  padding:13px 18px;border-bottom:1px solid var(--line-soft);
+  transition:.16s;
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:var(--panel-2)}
+.update-time{font-size:12px;color:var(--main);font-weight:700;letter-spacing:.02em}
+.update-item h4{margin:0;font-size:14px;font-weight:600}
+.update-item p{margin:2px 0 0;font-size:12.3px;color:var(--text-dim)}
+.update-item .badge{
+  font-size:11px;color:var(--text-soft);border:1px solid var(--line);
+  padding:2px 9px;border-radius:999px;white-space:nowrap;
+}
+@media(max-width:740px){
+  .update-item{grid-template-columns:1fr;gap:4px;padding:12px 14px}
+  .update-item .badge{justify-self:start;margin-top:4px}
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat-item{
+  display:flex;flex-direction:column;gap:4px;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-s);
+  padding:14px 15px;transition:.18s;
+}
+.cat-item:hover{border-color:var(--accent);background:rgba(51,224,192,.06)}
+.cat-item strong{font-size:14px;font-weight:700}
+.cat-item span{font-size:11.5px;color:var(--text-dim)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius-l);padding:28px 30px;
+}
+.article h3{
+  font-size:16.5px;margin:26px 0 10px;font-weight:800;color:#fff;
+  display:flex;align-items:center;gap:9px;
+}
+.article h3::before{content:"";width:6px;height:6px;background:var(--main);border-radius:50%}
+.article h3:first-of-type{margin-top:6px}
+.article p{margin:0 0 12px;color:var(--text-soft);font-size:14.2px;line-height:1.88}
+.article ul{margin:0 0 14px;padding-left:20px;color:var(--text-soft);font-size:14.2px;line-height:1.9}
+.article li{margin-bottom:5px}
+.article li b{color:var(--text)}
+.quote{
+  border-left:3px solid var(--accent-2);
+  background:rgba(255,201,60,.06);
+  padding:12px 16px;border-radius:0 8px 8px 0;
+  color:#f0e6cf;font-size:13.5px;margin:16px 0;
+}
+@media(max-width:740px){.article{padding:20px 18px}}
+
+/* 体验指南 步骤 */
+.steps{display:flex;flex-direction:column;gap:12px;counter-reset:s}
+.step{
+  display:grid;grid-template-columns:44px 1fr;gap:14px;
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:16px 18px;
+}
+.step .num{
+  counter-increment:s;width:44px;height:44px;border-radius:12px;
+  display:grid;place-items:center;font-weight:800;font-size:15px;
+  background:linear-gradient(135deg,rgba(255,61,127,.2),rgba(255,201,60,.12));
+  border:1px solid rgba(255,61,127,.32);color:var(--main);
+}
+.step .num::before{content:"0" counter(s)}
+.step h4{margin:0 0 4px;font-size:14.5px;font-weight:700}
+.step p{margin:0;font-size:13px;color:var(--text-soft);line-height:1.75}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius-s);overflow:hidden;
+}
+.faq details[open]{border-color:rgba(255,61,127,.45)}
+.faq summary{
+  cursor:pointer;padding:14px 18px;font-size:14px;font-weight:600;
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:17px;color:var(--main);font-weight:700;flex:0 0 auto;
+  transition:.2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 18px 15px;font-size:13.3px;color:var(--text-soft);line-height:1.85}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:14px 16px;
+}
+.comment header{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-size:12px;font-weight:700;color:#0b0b12;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+}
+.comment header strong{font-size:13px;font-weight:700}
+.comment header time{font-size:11px;color:var(--text-dim);margin-left:auto}
+.comment p{margin:0;font-size:13px;color:var(--text-soft);line-height:1.75}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.news-item{
+  display:grid;grid-template-columns:104px 1fr;gap:13px;
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:12px;transition:.18s;
+}
+.news-item:hover{border-color:var(--line)}
+.news-item img{width:104px;height:78px;object-fit:cover;border-radius:8px}
+.news-item h4{margin:0 0 4px;font-size:13.5px;font-weight:700;line-height:1.5}
+.news-item time{font-size:11px;color:var(--main);display:block;margin-bottom:4px}
+.news-item p{margin:0;font-size:12px;color:var(--text-dim);line-height:1.6}
+
+/* 相关推荐 标签索引 */
+.tag-cloud{display:flex;flex-wrap:wrap;gap:9px}
+.tag-cloud a{
+  font-size:13px;padding:7px 14px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line-soft);color:var(--text-soft);
+  transition:.18s;
+}
+.tag-cloud a:hover{border-color:var(--main);color:#fff;background:rgba(255,61,127,.12)}
+.tag-cloud a small{font-size:10.5px;color:var(--text-dim);margin-left:6px}
+
+/* 榜单 */
+.rank{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);overflow:hidden;
+}
+.rank-row{
+  display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;
+  padding:12px 18px;border-bottom:1px solid var(--line-soft);
+}
+.rank-row:last-child{border-bottom:0}
+.rank-row .idx{
+  font-size:15px;font-weight:900;color:var(--text-dim);font-style:italic;
+}
+.rank-row:nth-child(1) .idx{color:var(--main)}
+.rank-row:nth-child(2) .idx{color:var(--accent-2)}
+.rank-row:nth-child(3) .idx{color:var(--accent)}
+.rank-row strong{font-size:14px;font-weight:600;display:block}
+.rank-row span{font-size:11.5px;color:var(--text-dim)}
+.rank-row .score{font-size:12.5px;font-weight:700;color:var(--accent-2)}
+
+/* 页尾 */
+.footer{
+  margin-top:44px;border-top:1px solid var(--line-soft);
+  background:linear-gradient(180deg,transparent,rgba(255,61,127,.045));
+}
+.footer-inner{
+  width:min(1360px,100% - 32px);margin:0 auto;
+  padding:40px 0 26px;
+  display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px;
+}
+.footer-brand p{font-size:13px;color:var(--text-dim);line-height:1.8;margin:12px 0 0;max-width:34ch}
+.footer h5{font-size:12px;letter-spacing:.14em;color:var(--text-dim);margin:0 0 12px;font-weight:700}
+.footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.footer ul a{font-size:13px;color:var(--text-soft)}
+.footer ul a:hover{color:var(--main)}
+.footer-bottom{
+  border-top:1px solid var(--line-soft);
+  width:min(1360px,100% - 32px);margin:0 auto;
+  padding:16px 0 30px;
+  font-size:12px;color:var(--text-dim);
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;
+}
+@media(max-width:1024px){
+  .footer-inner{grid-template-columns:1fr 1fr;gap:26px}
+  .footer-brand{grid-column:1/-1}
+}
+@media(max-width:740px){
+  .footer-inner{width:calc(100% - 24px);grid-template-columns:1fr 1fr;padding-top:30px}
+  .footer-bottom{width:calc(100% - 24px);flex-direction:column}
+}
+
+/* 搜索浮层 */
+.search-panel{
+  position:fixed;inset:0;z-index:90;display:none;
+  background:rgba(6,6,10,.82);backdrop-filter:blur(6px);
+  padding:80px 20px 20px;
+}
+.search-panel.open{display:block}
+.search-box{
+  width:min(680px,100%);margin:0 auto;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-l);padding:20px;
+  box-shadow:var(--shadow);
+}
+.search-box input{
+  width:100%;padding:13px 16px;font-size:15px;color:#fff;
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;
+  outline:none;
+}
+.search-box input:focus{border-color:var(--accent)}
+.search-results{margin-top:14px;max-height:52vh;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.search-results a{
+  padding:10px 12px;border-radius:8px;font-size:13.5px;
+  background:var(--bg-soft);border:1px solid transparent;
+}
+.search-results a:hover{border-color:var(--main)}
+.search-results a small{display:block;font-size:11.5px;color:var(--text-dim);margin-top:2px}
+.search-empty{font-size:13px;color:var(--text-dim);padding:14px 4px}
+.search-close{
+  position:absolute;right:22px;top:22px;background:transparent;border:1px solid var(--line);
+  color:var(--text-soft);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:18px;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="announce-inner">
+    <span class="dot"></span>
+    <div class="announce-track"><span><b>本周新增 9 场长时段实录</b> · <span class="hide-sm">柏林地下 Techno 6 小时整场已上线，附分轨曲目单</span></span></div>
+    <a href="#latest">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="3小时现场打碟视频dj 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="8.4" stroke="#0b0b12" stroke-width="1.6"/>
+          <circle cx="12" cy="12" r="2.6" fill="#0b0b12"/>
+          <path d="M12 3.6v3.2M20.4 12h-3.2" stroke="#0b0b12" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>3小时现场打碟视频dj</strong>
+        <small>LONG SET ARCHIVE</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#overview" class="on">领域概览</a>
+      <a href="#featured">精选实录</a>
+      <a href="#latest">最新更新</a>
+      <a href="#category">风格分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">入坑路径</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">听众评论</a>
+      <a href="#news">相关资讯</a>
+      <a href="#rank">热度榜单</a>
+    </nav>
+    <div class="header-cta">
+      <button class="btn-ghost" type="button" id="searchOpen">搜索曲目</button>
+      <a class="btn-main" href="#featured">开始观看</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag">长时段实录 · 曲目单可查 · 每周更新</span>
+      <h1>3小时现场打碟视频dj</h1>
+      <p class="hero-desc">整理时长 3 小时以上的整场打碟实录：俱乐部驻场、仓库派对、户外日出场与直播长混音。每场标注曲风走向、曲目单节点与设备配置，方便你按风格挑选、按段落回看。</p>
+      <div class="hero-actions">
+        <a class="btn-main" href="#featured">浏览精选整场</a>
+        <a class="btn-ghost" href="#guide">先看入坑顺序</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>168</b><span>整场实录条目</span></div>
+        <div><b>3.0h</b><span>最短时长门槛</span></div>
+        <div><b>24</b><span>覆盖曲风分支</span></div>
+        <div><b>每周四</b><span>曲目单更新</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="deck-card">
+        <div class="deck-top">
+          <span class="rec"><i></i>REC 03:12:48</span>
+          <div class="deck-title">Berghain Floor · 凌晨场</div>
+          <div class="deck-sub">Techno / 132 BPM / 三小时不间断</div>
+        </div>
+        <div class="turntable"></div>
+        <div class="waveform">
+          <i style="animation-delay:0s"></i><i style="animation-delay:.12s"></i><i style="animation-delay:.24s"></i>
+          <i style="animation-delay:.36s"></i><i style="animation-delay:.48s"></i><i style="animation-delay:.6s"></i>
+          <i style="animation-delay:.72s"></i><i style="animation-delay:.84s"></i><i style="animation-delay:.96s"></i>
+          <i style="animation-delay:1.08s"></i><i style="animation-delay:1.2s"></i><i style="animation-delay:1.32s"></i>
+          <i style="animation-delay:1.44s"></i><i style="animation-delay:1.56s"></i><i style="animation-delay:1.68s"></i>
+          <i style="animation-delay:1.8s"></i><i style="animation-delay:1.92s"></i><i style="animation-delay:2.04s"></i>
+          <i style="animation-delay:2.16s"></i><i style="animation-delay:2.28s"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 主布局：左侧单栏 -->
+<div class="layout">
+
+  <!-- 左侧频道导航 -->
+  <aside class="side-nav" aria-label="频道导航">
+    <div class="side-box">
+      <h3>频道索引</h3>
+      <ul>
+        <li><a href="#overview" class="on">领域概览</a></li>
+        <li><a href="#featured">精选整场 <span>12</span></a></li>
+        <li><a href="#latest">最新更新 <span>10</span></a></li>
+        <li><a href="#category">风格分类 <span>8</span></a></li>
+        <li><a href="#deep">深度解析</a></li>
+        <li><a href="#guide">入坑路径</a></li>
+        <li><a href="#faq">常见问题 <span>6</span></a></li>
+        <li><a href="#comments">听众评论 <span>16</span></a></li>
+        <li><a href="#news">相关资讯 <span>6</span></a></li>
+        <li><a href="#related">相关推荐</a></li>
+        <li><a href="#rank">热度榜单</a></li>
+      </ul>
+    </div>
+    <div class="side-box">
+      <h3>本周焦点</h3>
+      <p class="side-note">日出场 House 长混音上线，第 118 分钟起的转调段落是全场分水岭，适合想学氛围推进的人重点回看。</p>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main">
+
+    <!-- 1 领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <h2>长时段打碟实录包含哪些方向</h2>
+        <p>曲风 · 场景 · 播放结构</p>
+      </div>
+      <div class="overview">
+        <p>所谓长时段整场，指的是单次连续播放三小时以上的实录，和十分钟的短视频混剪完全是两回事。它要解决的是<strong>能量曲线</strong>问题：开场如何用低频铺底、中段怎么推进、末尾怎么收，全靠选曲顺序而不是单曲质量堆叠。常见方向里，Techno 整场偏线性推进，House 长混音重视律动切换，Drum &amp; Bass 讲究双踩节奏的持续张力，而 Trance 与 Progressive 更依赖旋律层次一点点叠加。</p>
+        <p>场景差异同样明显。俱乐部驻场受限于场地声学与人群流动，凌晨两点到四点的段落往往是最狠的；仓库派对与户外日出场则把时间当作素材，日出前后的转调经常成为整场的记忆点。直播长混音介于两者之间，主播会在聊天区反馈下临时改曲，因此曲目单的偏差也更大。</p>
+        <p>值得关注的具体内容有三类：一是带完整分轨曲目单的整场实录，能逐段对照；二是设备与场景清单，包含唱机型号、混音台与效果器配置；三是曲风跨界的实验场次，比如 Techno 里混入 Breakbeat 的段落。判断一场值不值得投入三小时，先看它的<strong>能量曲线是否清晰</strong>，再看转场是否有设计感，而不是只看播放量。</p>
+        <div class="chip-row">
+          <span class="chip">Techno 线性推进</span>
+          <span class="chip">House 律动切换</span>
+          <span class="chip">Drum &amp; Bass 双踩</span>
+          <span class="chip">Progressive 旋律叠加</span>
+          <span class="chip">日出场转调</span>
+          <span class="chip">直播长混音</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <h2>精选整场实录</h2>
+        <a class="sec-more" href="#latest">看全部更新 →</a>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/berghain-techno31/400/300" width="400" height="300" loading="lazy" alt="柏林仓库 Techno 凌晨整场实录封面">
+            <span class="type">Techno</span>
+            <span class="dur">3:42:10</span>
+          </div>
+          <div class="card-body">
+            <h3>柏林仓库凌晨场 · 132 BPM 线性推进</h3>
+            <p>从 122 BPM 缓慢爬升到 138 BPM，全程不加人声，靠低频与混响空间做层次。第 96 分钟进入双踩段，是整场能量拐点。</p>
+            <div class="card-tags"><span>线性推进</span><span>双踩段</span><span>无 vocal</span></div>
+            <div class="card-meta"><span>播放 42.6 万</span><b>9.3 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/sunrise-house18/400/300" width="400" height="300" loading="lazy" alt="海边日出 House 长混音现场封面">
+            <span class="type">House</span>
+            <span class="dur">3:18:44</span>
+          </div>
+          <div class="card-body">
+            <h3>海边日出场 · House 长混音三段式</h3>
+            <p>开场用慢速 Deep House 铺底，日出时切到带钢琴 loop 的经典段落，收尾回到柔和氛围。适合想学情绪推进的人反复看。</p>
+            <div class="card-tags"><span>Deep House</span><span>日出转调</span><span>钢琴 loop</span></div>
+            <div class="card-meta"><span>播放 31.2 万</span><b>9.1 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/dnb-b2b44/400/300" width="400" height="300" loading="lazy" alt="两人 B2B 打碟 Drum and Bass 整场封面">
+            <span class="type">Drum &amp; Bass</span>
+            <span class="dur">3:05:22</span>
+          </div>
+          <div class="card-body">
+            <h3>双人 B2B · Drum &amp; Bass 全程双踩</h3>
+            <p>两位 DJ 交替接碟，每人两首轮换，节奏始终保持在 174 BPM。看点是接碟点的处理，几乎听不出切换缝隙。</p>
+            <div class="card-tags"><span>B2B 接碟</span><span>174 BPM</span><span>无缝切换</span></div>
+            <div class="card-meta"><span>播放 27.8 万</span><b>8.9 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/progressive-trance07/400/300" width="400" height="300" loading="lazy" alt="Progressive Trance 三小时旋律叠层封面">
+            <span class="type">Progressive</span>
+            <span class="dur">3:31:05</span>
+          </div>
+          <div class="card-body">
+            <h3>Progressive Trance · 旋律叠层专场</h3>
+            <p>整场围绕长旋律展开，每二十分钟加一层合成器。第 140 分钟的高潮段是全片重点，适合戴耳机完整听。</p>
+            <div class="card-tags"><span>旋律叠层</span><span>长句结构</span><span>耳机向</span></div>
+            <div class="card-meta"><span>播放 19.4 万</span><b>8.8 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/live-stream-dj52/400/300" width="400" height="300" loading="lazy" alt="居家直播长混音打碟实录封面">
+            <span class="type">直播长混音</span>
+            <span class="dur">4:02:37</span>
+          </div>
+          <div class="card-body">
+            <h3>居家直播 · 四小时点播长混音</h3>
+            <p>观众在聊天区点曲，主播现场接碟，曲风在 Techno 与 Breakbeat 间来回跳。看点是临场应变与选曲判断。</p>
+            <div class="card-tags"><span>观众点曲</span><span>Breakbeat</span><span>临场接碟</span></div>
+            <div class="card-meta"><span>播放 24.1 万</span><b>8.7 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/vinyl-only09/400/300" width="400" height="300" loading="lazy" alt="纯黑胶打碟三小时实录封面">
+            <span class="type">黑胶专场</span>
+            <span class="dur">3:24:18</span>
+          </div>
+          <div class="card-body">
+            <h3>纯黑胶接碟 · 三小时不重复曲目</h3>
+            <p>全程只用唱片，没有数字设备。接碟靠手动对拍，偶尔出现的细微速度差反而成了现场感的一部分。</p>
+            <div class="card-tags"><span>黑胶</span><span>手动对拍</span><span>现场感</span></div>
+            <div class="card-meta"><span>播放 16.7 万</span><b>9.0 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/festival-mainstage63/400/300" width="400" height="300" loading="lazy" alt="大型音乐节主舞台三小时打碟封面">
+            <span class="type">音乐节</span>
+            <span class="dur">3:00:51</span>
+          </div>
+          <div class="card-body">
+            <h3>音乐节主舞台 · 三小时大场控场</h3>
+            <p>面向数千人的大场，选曲偏向高传唱度与强记忆点。看点是每二十分钟一次的集体欢呼点设计。</p>
+            <div class="card-tags"><span>大场控场</span><span>高传唱度</span><span>欢呼点</span></div>
+            <div class="card-meta"><span>播放 38.5 万</span><b>8.6 分</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/warehouse-acid27/400/300" width="400" height="300" loading="lazy" alt="仓库派对 Acid 音色整场实录封面">
+            <span class="type">Acid</span>
+            <span class="dur">3:15:33</span>
+          </div>
+          <div class="card-body">
+            <h3>仓库派对 · Acid 音色一路推到底</h3>
+            <p>303 音色贯穿全场，滤波器开合是主要变化手段。第 70 分钟起进入高共振段，属于对耳朵有要求的类型。</p>
+            <div class="card-tags"><span>303 音色</span><span>滤波器开合</span><span>高共振</span></div>
+            <div class="card-meta"><span>播放 12.9 万</span><b>8.5 分</b></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="latest">
+      <div class="sec-head">
+        <h2>最新更新与上线条目</h2>
+        <p>按时间倒序</p>
+      </div>
+      <div class="update-list">
+        <div class="update-item">
+          <span class="update-time">12-03</span>
+          <div><h4>柏林仓库凌晨场 · 分轨曲目单补齐</h4><p>第 96 分钟双踩段前后的 11 首曲目已全部标注</p></div>
+          <span class="badge">曲目单</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-02</span>
+          <div><h4>海边日出场 House 长混音上线</h4><p>3 小时 18 分完整实录，含日出转调段标注</p></div>
+          <span class="badge">新实录</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-01</span>
+          <div><h4>双人 B2B Drum &amp; Bass 接碟点解析</h4><p>新增两位 DJ 轮换接碟的时间轴标记</p></div>
+          <span class="badge">解析</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-30</span>
+          <div><h4>Progressive Trance 专场第 140 分钟高潮段单独切条</h4><p>可分段回看，适合学旋律叠层</p></div>
+          <span class="badge">分段</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-29</span>
+          <div><h4>居家直播四小时点播场次追加设备清单</h4><p>唱机、混音台、声卡型号已补全</p></div>
+          <span class="badge">设备</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-28</span>
+          <div><h4>纯黑胶专场增加手动对拍说明</h4><p>标注了三处速度差的出现位置</p></div>
+          <span class="badge">说明</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-27</span>
+          <div><h4>音乐节主舞台场次画质升级</h4><p>1080P 版本替换原清晰度源</p></div>
+          <span class="badge">画质</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-26</span>
+          <div><h4>仓库派对 Acid 场次新增共振段提示</h4><p>高共振区间建议降低音量收听</p></div>
+          <span class="badge">提示</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-25</span>
+          <div><h4>Techno 线性推进专题新增 3 场对照条目</h4><p>可按 BPM 区间横向比较能量曲线</p></div>
+          <span class="badge">专题</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-24</span>
+          <div><h4>入坑路径章节重排</h4><p>按曲风门槛重新排列推荐顺序</p></div>
+          <span class="badge">路径</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="category">
+      <div class="sec-head">
+        <h2>按曲风与场景分类</h2>
+        <p>8 个入口</p>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#featured"><strong>Techno</strong><span>线性推进 · 132 BPM 上下</span></a>
+        <a class="cat-item" href="#featured"><strong>House 长混音</strong><span>律动切换 · 钢琴 loop</span></a>
+        <a class="cat-item" href="#featured"><strong>Drum &amp; Bass</strong><span>双踩节奏 · 174 BPM</span></a>
+        <a class="cat-item" href="#featured"><strong>Progressive Trance</strong><span>旋律叠层 · 长句结构</span></a>
+        <a class="cat-item" href="#featured"><strong>黑胶专场</strong><span>手动对拍 · 不重复曲目</span></a>
+        <a class="cat-item" href="#featured"><strong>直播长混音</strong><span>观众点曲 · 临场接碟</span></a>
+        <a class="cat-item" href="#featured"><strong>音乐节主舞台</strong><span>大场控场 · 欢呼点设计</span></a>
+        <a class="cat-item" href="#featured"><strong>Acid 与实验</strong><span>303 音色 · 滤波器开合</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：三小时实录到底看什么</h2>
+        <p>结构 · 转场 · 判断维度</p>
+      </div>
+      <article class="article">
+        <p>如果只看单曲，长时段实录的价值会被完全浪费。三小时的意义在于<strong>时间维度上的设计</strong>：选曲顺序如何服务一条能量曲线，转场如何在不打断律动的前提下换气，以及 DJ 在体力与注意力下降的后半段如何维持质量。下面按三个维度拆开讲。</p>
+
+        <h3>维度一：能量曲线的三种典型形状</h3>
+        <p>第一种是线性爬升，Techno 整场最常用，从 120 BPM 左右起步，每三十分钟抬一点，到第二小时末达到峰值后保持。这种形状的好处是稳定，缺点是缺少惊喜，全靠音色细节撑住。</p>
+        <p>第二种是双峰结构，House 与 Progressive 常见，第一小时末给一次小高潮，第二小时中段回落，最后一小时再推上去。回落段不是偷懒，而是给听众留出呼吸空间，也让后面的高潮更有对比。</p>
+        <p>第三种是波浪式，直播长混音与 B2B 场次最多见，能量随聊天区反馈或两人交替而起伏。这种形状的曲目单最难写准，因为现场变量太多。</p>
+
+        <h3>维度二：转场处理的三个判断点</h3>
+        <ul>
+          <li><b>接碟点是否干净：</b>两首曲子的鼓组是否对齐，低频有没有互相打架。黑胶场次允许细微速度差，数字场次则要求更精确。</li>
+          <li><b>是否有过渡素材：</b>成熟的长混音会用一段氛围音、一句人声采样或一段纯鼓作为桥梁，而不是硬切。</li>
+          <li><b>转调是否服务整体：</b>突然的调性变化如果和能量曲线方向一致，就是加分项；反之会显得突兀。</li>
+        </ul>
+
+        <h3>维度三：不同曲风的评判侧重</h3>
+        <p>Techno 看持续推进力，重点在第二小时有没有塌陷；House 看律动切换是否自然，尤其是钢琴与 vocal 段落的衔接；Drum &amp; Bass 看双踩节奏的持续张力，接碟缝隙越小越成熟；Progressive Trance 看旋律层次是否一层层加上去，而不是一次性堆满。</p>
+        <div class="quote">一句话判断法：把进度条拖到第 90 分钟，如果那一段单独听依然成立，这场整场大概率值得完整回看。</div>
+        <p>最后提醒一点，三小时实录不适合一次性连续看完。比较合理的做法是先看曲目单挑出三个节点，各听五分钟，确认风格与能量走向符合口味后再完整播放。这样既节省时间，也更容易抓住转场设计的意图。</p>
+      </article>
+    </section>
+
+    <!-- 6 体验指南 / 消费路径 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <h2>第一次看整场，按这个顺序来</h2>
+        <p>四步判断法</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num" aria-hidden="true"></span>
+          <div>
+            <h4>先按曲风定门槛</h4>
+            <p>完全没接触过电子音乐，从 House 长混音入手，律动清晰、变化温和；已经常听俱乐部音乐，可以直接进 Techno 线性推进；喜欢强烈节奏冲击，再考虑 Drum &amp; Bass。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true"></span>
+          <div>
+            <h4>看曲目单是否完整</h4>
+            <p>带分轨曲目单的场次优先。曲目单越细，说明制作者越认真，你也能提前判断选曲是否符合口味，而不是盲听三小时。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true"></span>
+          <div>
+            <h4>抽查第 60 与第 120 分钟</h4>
+            <p>这两个位置最能反映能量曲线。第 60 分钟该有第一次抬升，第 120 分钟该是峰值区。如果两处都平，整场大概率缺少设计。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true"></span>
+          <div>
+            <h4>再决定是否完整回看</h4>
+            <p>确认风格与节奏走向后，完整播放一遍，重点留意转场。同类条目之间横向比较时，优先看转场处理，而不是曲目知名度。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>6 个高频疑问</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>三小时整场实录一般多久更新一次？</summary>
+          <div class="ans">常规更新节奏是每周四补充曲目单，新实录视素材情况每周 1 到 3 场。大型音乐节或仓库派对结束后，通常会在三到五天内上线完整版本。</div>
+        </details>
+        <details>
+          <summary>Techno 和 Tech House 的长混音有什么区别？</summary>
+          <div class="ans">Techno 更强调线性推进与音色层次，人声极少；Tech House 保留 House 的律动骨架，会插入短句人声采样与更明显的贝斯律动。听感上后者更容易跟着点头，前者更偏沉浸。</div>
+        </details>
+        <details>
+          <summary>第一次接触，从哪一场开始看比较好？</summary>
+          <div class="ans">建议从海边日出场 House 长混音开始，三段式结构清晰，情绪推进温和，适合建立对整场节奏的基本认知。看完再进柏林仓库的 Techno 场次，对比会很明显。</div>
+        </details>
+        <details>
+          <summary>整场里 DJ 到底在做什么，为什么不能直接连播歌单？</summary>
+          <div class="ans">核心工作在接碟与能量管理：对齐鼓组、控制低频冲突、用过渡素材衔接、根据现场反馈临时调整选曲。直接连播歌单缺少这些处理，律动会断，能量曲线也不连贯。</div>
+        </details>
+        <details>
+          <summary>纯黑胶场次和数字设备场次，评判标准一样吗？</summary>
+          <div class="ans">不完全一样。黑胶受限于唱片数量与手动对拍，允许细微速度差，评判更看重选曲稀有度与接碟胆量；数字场次要求更精确的接碟点和更丰富的效果处理，容错空间小。</div>
+        </details>
+        <details>
+          <summary>一场三小时实录，什么样的转场算合格？</summary>
+          <div class="ans">基本标准是鼓组对齐、低频不打架、过渡自然。进阶标准是转场服务能量曲线方向，并带有可识别的过渡素材。如果连续几次转场都靠硬切完成，整场质量通常不高。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <h2>听众评论</h2>
+        <p>16 条真实语气反馈</p>
+      </div>
+      <div class="comments">
+        <div class="comment"><header><span class="avatar">夜</span><strong>夜航船阿哲</strong><time>12-03</time></header><p>柏林那场第 96 分钟的双踩段确实狠，之前听别的整场一直没找到这个感觉。</p></div>
+        <div class="comment"><header><span class="avatar">低</span><strong>低频过敏</strong><time>12-03</time></header><p>日出场 House 的钢琴段有点太甜了，我个人更喜欢后半段的氛围收尾。</p></div>
+        <div class="comment"><header><span class="avatar">B</span><strong>B2B爱好者</strong><time>12-02</time></header><p>双人接碟那个缝隙处理真的服气，反复听了三遍才听出切换点。</p></div>
+        <div class="comment"><header><span class="avatar">耳</span><strong>耳机常驻</strong><time>12-02</time></header><p>Progressive 那场第 140 分钟的高潮，戴耳机听确实不一样，层次一层层叠上来。</p></div>
+        <div class="comment"><header><span class="avatar">黑</span><strong>黑胶老周</strong><time>12-01</time></header><p>纯黑胶场次那三处速度差我觉得是加分项，太精确反而少了现场味。</p></div>
+        <div class="comment"><header><span class="avatar">仓</span><strong>仓库常客</strong><time>12-01</time></header><p>Acid 那场高共振段确实对耳朵有要求，我中途调低了两次音量。</p></div>
+        <div class="comment"><header><span class="avatar">直</span><strong>直播间蹲守</strong><time>11-30</time></header><p>四小时点播场次的临场应变是真本事，观众点了一首完全不在计划里的曲子也接住了。</p></div>
+        <div class="comment"><header><span class="avatar">节</span><strong>音乐节散人</strong><time>11-30</time></header><p>主舞台那场欢呼点设计得很明显，但传唱度高的曲子确实容易带气氛，不算缺点。</p></div>
+        <div class="comment"><header><span class="avatar">慢</span><strong>慢热型听众</strong><time>11-29</time></header><p>第一次看整场就是按入坑路径选的日出场，确实没被劝退，谢谢这个顺序。</p></div>
+        <div class="comment"><header><span class="avatar">曲</span><strong>曲目单控</strong><time>11-29</time></header><p>分轨曲目单补齐这点太重要了，之前只能靠耳朵猜曲名，现在能逐段对照。</p></div>
+        <div class="comment"><header><span class="avatar">中</span><strong>中段控</strong><time>11-28</time></header><p>我一般直接跳到第 90 分钟开始听，这个判断法确实好用，省时间。</p></div>
+        <div class="comment"><header><span class="avatar">设</span><strong>设备党老李</strong><time>11-28</time></header><p>设备清单补全之后能看出不少门道，唱机型号和混音台搭配确实影响接碟手感。</p></div>
+        <div class="comment"><header><span class="avatar">线</span><strong>线性推进派</strong><time>11-27</time></header><p>Techno 线性场次第二小时容易塌，这几场对照下来差别挺明显。</p></div>
+        <div class="comment"><header><span class="avatar">新</span><strong>新手上路小陈</strong><time>11-27</time></header><p>说实话三小时有点长，我分了三次才看完，但转场那段确实值得反复看。</p></div>
+        <div class="comment"><header><span class="avatar">波</span><strong>波浪式爱好者</strong><time>11-26</time></header><p>波浪式能量更真实，现场本来就不可能一路往上推，起伏才像真的。</p></div>
+        <div class="comment"><header><span class="avatar">对</span><strong>对拍强迫症</strong><time>11-26</time></header><p>黑胶场次速度差我能接受，但数字场次如果有明显没对齐我会直接关掉。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <p>6 条动态</p>
+      </div>
+      <div class="news">
+        <a class="news-item" href="#news">
+          <img src="https://picsum.photos/seed/news-berghain-archive/600/400" width="104" height="78" loading="lazy" alt="柏林仓库整场实录归档公告配图">
+          <div><time>2026-12-02</time><h4>柏林仓库整场实录归档上线</h4><p>含 11 首双踩段曲目标注，可按段回看。</p></div>
+        </a>
+        <a class="news-item" href="#news">
+          <img src="https://picsum.photos/seed/news-sunrise-set/600/400" width="104" height="78" loading="lazy" alt="海边日出场转调段讨论配图">
+          <div><time>2026-11-30</time><h4>日出场转调段成为讨论焦点</h4><p>社区围绕第 118 分钟的调性变化展开比较。</p></div>
+        </a>
+        <a class="news-item" href="#news">
+          <img src="https://picsum.photos/seed/news-vinyl-comeback/600/400" width="104" height="78" loading="lazy" alt="纯黑胶专场回潮资讯配图">
+          <div><time>2026-11-28</time><h4>纯黑胶专场条目数量回升</h4><p>本月新增三场不重复曲目的手动对拍实录。</p></div>
+        </a>
+        <a class="news-item" href="#news">
+          <img src="https://picsum.photos/seed/news-stream-dj/600/400" width="104" height="78" loading="lazy" alt="直播长混音点播场次资讯配图">
+          <div><time>2026-11-26</time><h4>直播点播长混音时长普遍拉长</h4><p>四小时以上场次增加，临场接碟比例明显上升。</p></div>
+        </a>
+        <a class="news-item" href="#news">
+          <img src="https://picsum.photos/seed/news-acid-warning/600/400" width="104" height="78" loading="lazy" alt="Acid 高共振段收听提示配图">
+          <div><time>2026-11-24</time><h4>Acid 场次新增高共振段音量提示</h4><p>建议在滤波器开合区间适当降低输出。</p></div>
+        </a>
+        <a class="news-item" href="#news">
+          <img src="https://picsum.photos/seed/news-b2b-analysis/600/400" width="104" height="78" loading="lazy" alt="双人接碟点解析上线配图">
+          <div><time>2026-11-22</time><h4>双人接碟点解析加入时间轴</h4><p>两位 DJ 轮换节奏与切换缝隙可逐点对照。</p></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <h2>相关推荐方向</h2>
+        <p>延伸内容索引</p>
+      </div>
+      <div class="tag-cloud">
+        <a href="#deep">能量曲线设计<small>解析</small></a>
+        <a href="#featured">B2B 接碟实录<small>整场</small></a>
+        <a href="#featured">黑胶手动对拍<small>专场</small></a>
+        <a href="#guide">转场素材运用<small>方法</small></a>
+        <a href="#faq">Tech House 与 Techno 差异<small>对比</small></a>
+        <a href="#latest">日出场转调段<small>分段</small></a>
+        <a href="#rank">高共振 Acid 场次<small>榜单</small></a>
+        <a href="#deep">Progressive 旋律叠层<small>解析</small></a>
+      </div>
+    </section>
+
+    <!-- 11 补充板块：热度榜单 -->
+    <section class="section" id="rank">
+      <div class="sec-head">
+        <h2>本季热度榜单</h2>
+        <p>按完整播放完成率排序</p>
+      </div>
+      <div class="rank">
+        <div class="rank-row"><span class="idx">01</span><div><strong>柏林仓库凌晨场 · 132 BPM 线性推进</strong><span>Techno · 3:42:10</span></div><span class="score">完成率 78%</span></div>
+        <div class="rank-row"><span class="idx">02</span><div><strong>音乐节主舞台 · 三小时大场控场</strong><span>音乐节 · 3:00:51</span></div><span class="score">完成率 71%</span></div>
+        <div class="rank-row"><span class="idx">03</span><div><strong>海边日出场 · House 长混音三段式</strong><span>House · 3:18:44</span></div><span class="score">完成率 69%</span></div>
+        <div class="rank-row"><span class="idx">04</span><div><strong>双人 B2B · Drum &amp; Bass 全程双踩</strong><span>D&amp;B · 3:05:22</span></div><span class="score">完成率 64%</span></div>
+        <div class="rank-row"><span class="idx">05</span><div><strong>居家直播 · 四小时点播长混音</strong><span>直播 · 4:02:37</span></div><span class="score">完成率 58%</span></div>
+        <div class="rank-row"><span class="idx">06</span><div><strong>纯黑胶接碟 · 三小时不重复曲目</strong><span>黑胶 · 3:24:18</span></div><span class="score">完成率 55%</span></div>
+        <div class="rank-row"><span class="idx">07</span><div><strong>Progressive Trance · 旋律叠层专场</strong><span>Progressive · 3:31:05</span></div><span class="score">完成率 52%</span></div>
+        <div class="rank-row"><span class="idx">08</span><div><strong>仓库派对 · Acid 音色一路推到底</strong><span>Acid · 3:15:33</span></div><span class="score">完成率 47%</span></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="8.4" stroke="#0b0b12" stroke-width="1.6"/>
+            <circle cx="12" cy="12" r="2.6" fill="#0b0b12"/>
+            <path d="M12 3.6v3.2M20.4 12h-3.2" stroke="#0b0b12" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>3小时现场打碟视频dj</strong><small>LONG SET ARCHIVE</small></span>
+      </div>
+      <p>专注收录三小时以上整场打碟实录，标注曲目单节点、能量曲线与设备配置，服务想按风格挑选与学习混音编排的听众。</p>
+    </div>
+    <div>
+      <h5>内容频道</h5>
+      <ul>
+        <li><a href="#featured">精选整场实录</a></li>
+        <li><a href="#latest">最新更新</a></li>
+        <li><a href="#category">曲风分类</a></li>
+        <li><a href="#rank">热度榜单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>学习参考</h5>
+      <ul>
+        <li><a href="#deep">能量曲线解析</a></li>
+        <li><a href="#guide">入坑路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">相关资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>社区</h5>
+      <ul>
+        <li><a href="#comments">听众评论</a></li>
+        <li><a href="#related">相关推荐</a></li>
+        <li><a href="#overview">领域概览</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>内容说明：曲目信息、播放数据与评分均为条目示例，用于展示页面结构。</span>
+    <span>© 2026 3小时现场打碟视频dj · 长时段实录归档</span>
+  </div>
+</footer>
+
+<!-- 搜索浮层 -->
+<div class="search-panel" id="searchPanel" role="dialog" aria-modal="true" aria-label="站内搜索">
+  <button class="search-close" type="button" id="searchClose" aria-label="关闭搜索">×</button>
+  <div class="search-box">
+    <input type="search" id="searchInput" placeholder="输入曲风、场次或条目名，如 Techno、黑胶、日出场" autocomplete="off">
+    <div class="search-results" id="searchResults">
+      <p class="search-empty">输入关键词开始查找站内条目。</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 搜索
+  var openBtn=document.getElementById('searchOpen');
+  var closeBtn=document.getElementById('searchClose');
+  var panel=document.getElementById('searchPanel');
+  var input=document.getElementById('searchInput');
+  var results=document.getElementById('searchResults');
+
+  var index=[
+    {t:'柏林仓库凌晨场 · 132 BPM 线性推进',d:'Techno 整场 · 3:42:10',h:'#featured'},
+    {t:'海边日出场 · House 长混音三段式',d:'House 整场 · 3:18:44',h:'#featured'},
+    {t:'双人 B2B · Drum & Bass 全程双踩',d:'D&B 整场 · 3:05:22',h:'#featured'},
+    {t:'Progressive Trance · 旋律叠层专场',d:'Progressive 整场 · 3:31:05',h:'#featured'},
+    {t:'居家直播 · 四小时点播长混音',d:'直播长混音 · 4:02:37',h:'#featured'},
+    {t:'纯黑胶接碟 · 三小时不重复曲目',d:'黑胶专场 · 3:24:18',h:'#featured'},
+    {t:'音乐节主舞台 · 三小时大场控场',d:'音乐节整场 · 3:00:51',h:'#featured'},
+    {t:'仓库派对 · Acid 音色一路推到底',d:'Acid 整场 · 3:15:33',h:'#featured'},
+    {t:'能量曲线的三种典型形状',d:'深度解析 · 线性 / 双峰 / 波浪',h:'#deep'},
+    {t:'转场处理的三个判断点',d:'深度解析 · 接碟点与过渡素材',h:'#deep'},
+    {t:'第一次看整场，按这个顺序来',d:'入坑路径 · 四步判断法',h:'#guide'},
+    {t:'Techno 和 Tech House 的长混音有什么区别',d:'常见问题 · 曲风差异',h:'#faq'},
+    {t:'纯黑胶场次和数字设备场次评判标准',d:'常见问题 · 设备对比',h:'#faq'},
+    {t:'本季热度榜单',d:'按完整播放完成率排序',h:'#rank'},
+    {t:'相关资讯 · 柏林仓库整场实录归档上线',d:'2026-12-02',h:'#news'}
+  ];
+
+  function render(kw){
+    var q=(kw||'').trim().toLowerCase();
+    if(!q){results.innerHTML='<p class="search-empty">输入关键词开始查找站内条目。</p>';return;}
+    var hits=index.filter(function(i){
+      return (i.t+' '+i.d).toLowerCase().indexOf(q)>-1;
+    });
+    if(!hits.length){
+      results.innerHTML='<p class="search-empty">没有找到与“'+kw.replace(/[<>&]/g,'')+'”相关的条目，试试“Techno”“黑胶”或“日出场”。</p>';
+      return;
+    }
+    results.innerHTML=hits.map(function(i){
+      return '<a href="'+i.h+'"><span>'+i.t+'</span><small>'+i.d+'</small></a>';
+    }).join('');
+  }
+
+  function openPanel(){
+    panel.classList.add('open');
+    input.value='';
+    render('');
+    input.focus();
+  }
+  function closePanel(){
+    panel.classList.remove('open');
+    openBtn.focus();
+  }
+
+  openBtn.addEventListener('click',openPanel);
+  closeBtn.addEventListener('click',closePanel);
+  panel.addEventListener('click',function(e){
+    if(e.target===panel) closePanel();
+  });
+  input.addEventListener('input',function(){render(input.value);});
+  results.addEventListener('click',function(e){
+    if(e.target.closest('a')) closePanel();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape' && panel.classList.contains('open')) closePanel();
+  });
+
+  // 频道高亮
+  var navLinks=document.querySelectorAll('.main-nav a, .side-nav ul a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main .section'));
+  if('IntersectionObserver' in window && sections.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id='#'+en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('on',a.getAttribute('href')===id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+  </html>
